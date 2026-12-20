@@ -1,0 +1,1 @@
+{"schema_version":1,"current_feature":"signal-hub-api","features":[{"id":"signal-hub-api","title":"Signal Hub API","status":"planned","acceptance":["FastAPI server running on port 8000","GET /health returns 200","POST /api/v1/bots registers a bot"],"implementation":"app/main.py","tests":"tests/test_api.py"}]}
