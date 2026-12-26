@@ -1,7 +1,16 @@
 # Changelog
 
-## 1.0.0 — work-in-progress checkpoint
+## 1.1.0 — work-in-progress checkpoint
 
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.1.0 — 2026-12-26
+### Added
+- GET /api/v1/bots listing endpoint
+- In-memory bot store with auto-generated bot IDs
+- test_list_bots test
+
+## 1.0.0 — work-in-progress checkpoint
 Partial code published for continued development. Known issues: STATUS.md.
 
 # CHANGELOG
