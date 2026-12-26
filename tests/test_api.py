@@ -12,4 +12,15 @@ def test_health():
 def test_register_bot():
     response = client.post("/api/v1/bots")
     assert response.status_code == 201
-    assert response.json() == {"status": "bot registered"}
+    assert response.json() == {"status": "bot registered", "bot_id": "1"}
+
+def test_list_bots():
+    # Register a bot first
+    client.post("/api/v1/bots")
+    # List bots - should see the registered one
+    response = client.get("/api/v1/bots")
+    assert response.status_code == 200
+    data = response.json()
+    assert "bots" in data
+    assert len(data["bots"]) >= 1
+    assert data["bots"][0]["status"] == "registered"
