@@ -29,3 +29,11 @@ async def list_bots():
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
+
+@app.get("/api/v1/bots/{bot_id}")
+async def get_bot(bot_id: str):
+    """Retrieve a specific bot by ID."""
+    bot = _bots.get(bot_id)
+    if bot is None:
+        return JSONResponse({"error": "bot not found"}, status_code=404)
+    return JSONResponse({"bot": bot}, status_code=200)
