@@ -15,3 +15,7 @@ Status: in_progress
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
 
+Implementation: `app/main.py: added GET /api/v1/bots/{bot_id} endpoint`
+
+Tests: `tests/test_api.py: pre-existing test ordering issue with _bots state`
+
